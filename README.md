@@ -1,3 +1,1 @@
-# Portfolio
-
-Personal portfolio site.
+﻿# Portfolio
